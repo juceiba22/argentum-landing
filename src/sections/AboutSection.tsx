@@ -4,7 +4,7 @@ import AnimatedText from '../components/AnimatedText'
 import ContactButton from '../components/ContactButton'
 
 // Image served from /public
-const PORTRAIT_IMG = '/sol de Mayo morado.png'
+const PORTRAIT_IMG = '/Sol de Mayo morado.png'
 
 const ABOUT_TEXT =
   'Desarrolladores, profesionales de las ciencias económicas y vibe coders nos unimos para crear las herramientas que necesitas para automatizar tu vida hoy, en tiempos de IA.'

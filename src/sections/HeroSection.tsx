@@ -4,7 +4,7 @@ import WhatsAppButton from '../components/WhatsAppButton'
 import Magnet from '../components/Magnet'
 
 // Image served from /public
-const PORTRAIT_IMG = '/sol de Mayo morado.png'
+const PORTRAIT_IMG = '/Sol de Mayo morado.png'
 
 const navLinks = [
   { label: 'Acerca de', href: '#about' },
