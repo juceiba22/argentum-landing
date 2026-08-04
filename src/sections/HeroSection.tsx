@@ -34,10 +34,10 @@ const HeroSection: React.FC = () => {
       </FadeIn>
 
       {/* Hero Heading */}
-      <FadeIn delay={0.15} y={40} className="overflow-hidden">
+      <FadeIn delay={0.15} y={40} className="overflow-hidden px-2">
         <h1
-          className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-center
-            text-[14vw] sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw]
+          className="hero-heading font-black uppercase tracking-tight leading-none w-full text-center
+            text-[9vw] sm:text-[9.5vw] md:text-[10.5vw] lg:text-[11.5vw]
             mt-6 sm:mt-4 md:-mt-5"
         >
           Argentum.devs
@@ -51,10 +51,10 @@ const HeroSection: React.FC = () => {
         className="absolute left-1/2 -translate-x-1/2 z-10
           top-1/2 -translate-y-1/2
           sm:top-auto sm:translate-y-0 sm:bottom-0
-          w-[280px] sm:w-[360px] md:w-[440px] lg:w-[520px]"
+          w-[320px] sm:w-[360px] md:w-[440px] lg:w-[520px]"
       >
         <FadeIn delay={0.6} y={30}>
-          <Sun3D className="w-full h-[280px] sm:h-[360px] md:h-[440px] lg:h-[520px]" />
+          <Sun3D className="w-full h-[320px] sm:h-[360px] md:h-[440px] lg:h-[520px]" />
         </FadeIn>
       </div>
 
