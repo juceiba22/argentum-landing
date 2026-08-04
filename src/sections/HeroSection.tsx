@@ -1,10 +1,7 @@
 import React from 'react'
 import FadeIn from '../components/FadeIn'
 import WhatsAppButton from '../components/WhatsAppButton'
-import Magnet from '../components/Magnet'
-
-// Image served from /public
-const PORTRAIT_IMG = '/Sol de Mayo morado.png'
+import Sun3D from '../components/Sun3D'
 
 const navLinks = [
   { label: 'Acerca de', href: '#about' },
@@ -47,10 +44,9 @@ const HeroSection: React.FC = () => {
         </h1>
       </FadeIn>
 
-      {/* Portrait — centered absolutely.
-          IMPORTANT: the outer div owns all CSS positional transforms
-          (translate-x-1/2, translate-y-1/2). FadeIn lives INSIDE so that
-          Framer Motion's entrance transform never conflicts with centering. */}
+      {/* Sol 3D — centered absolutely.
+          Outer div owns CSS positional transforms so Framer Motion
+          entrance animation never conflicts with centering. */}
       <div
         className="absolute left-1/2 -translate-x-1/2 z-10
           top-1/2 -translate-y-1/2
@@ -58,19 +54,7 @@ const HeroSection: React.FC = () => {
           w-[280px] sm:w-[360px] md:w-[440px] lg:w-[520px]"
       >
         <FadeIn delay={0.6} y={30}>
-          <Magnet
-            padding={150}
-            strength={3}
-            activeTransition="transform 0.3s ease-out"
-            inactiveTransition="transform 0.6s ease-in-out"
-          >
-            <img
-              src={PORTRAIT_IMG}
-              alt="Argentum.devs — equipo"
-              className="w-full h-auto select-none pointer-events-none"
-              draggable={false}
-            />
-          </Magnet>
+          <Sun3D className="w-full h-[280px] sm:h-[360px] md:h-[440px] lg:h-[520px]" />
         </FadeIn>
       </div>
 
