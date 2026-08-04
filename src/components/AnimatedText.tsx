@@ -1,4 +1,5 @@
-import React, { useRef, CSSProperties } from 'react'
+import React, { useRef } from 'react'
+import type { CSSProperties } from 'react'
 import { useScroll, useTransform, motion } from 'framer-motion'
 
 interface AnimatedTextProps {
