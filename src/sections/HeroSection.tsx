@@ -1,10 +1,17 @@
 import React from 'react'
-import { motion } from 'framer-motion'
 import FadeIn from '../components/FadeIn'
-import ContactButton from '../components/ContactButton'
+import WhatsAppButton from '../components/WhatsAppButton'
 import Magnet from '../components/Magnet'
 
-const navLinks = ['About', 'Price', 'Projects', 'Contact']
+// Image served from /public
+const PORTRAIT_IMG = '/sol de Mayo morado.png'
+
+const navLinks = [
+  { label: 'Acerca de', href: '#about' },
+  { label: 'Servicios',  href: '#price' },
+  { label: 'Proyectos', href: '#projects' },
+  { label: 'Contacto',  href: '#contact' },
+]
 
 const HeroSection: React.FC = () => {
   return (
@@ -18,12 +25,12 @@ const HeroSection: React.FC = () => {
         <nav className="flex justify-between items-center px-6 md:px-10 pt-6 md:pt-8">
           {navLinks.map((link) => (
             <a
-              key={link}
-              href={`#${link.toLowerCase()}`}
+              key={link.label}
+              href={link.href}
               className="text-sm md:text-lg lg:text-[1.4rem] font-medium uppercase tracking-wider transition-opacity duration-200 hover:opacity-70"
               style={{ color: '#D7E2EA' }}
             >
-              {link}
+              {link.label}
             </a>
           ))}
         </nav>
@@ -36,7 +43,7 @@ const HeroSection: React.FC = () => {
             text-[14vw] sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw]
             mt-6 sm:mt-4 md:-mt-5"
         >
-          Hi, i&apos;m jack
+          Argentum.devs
         </h1>
       </FadeIn>
 
@@ -58,8 +65,8 @@ const HeroSection: React.FC = () => {
             inactiveTransition="transform 0.6s ease-in-out"
           >
             <img
-              src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png"
-              alt="Jack — 3D Creator portrait"
+              src={PORTRAIT_IMG}
+              alt="Argentum.devs — equipo"
               className="w-full h-auto select-none pointer-events-none"
               draggable={false}
             />
@@ -79,13 +86,13 @@ const HeroSection: React.FC = () => {
               fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)',
             }}
           >
-            a 3d creator driven by crafting striking and unforgettable projects
+            Desarrollamos webs y apps enlatadas y a medida. Somos Argentum.devs
           </p>
         </FadeIn>
 
-        {/* Right: CTA button */}
+        {/* Right: WhatsApp CTA */}
         <FadeIn delay={0.5} y={20}>
-          <ContactButton />
+          <WhatsAppButton />
         </FadeIn>
       </div>
     </section>

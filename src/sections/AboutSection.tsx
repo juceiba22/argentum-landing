@@ -3,8 +3,11 @@ import FadeIn from '../components/FadeIn'
 import AnimatedText from '../components/AnimatedText'
 import ContactButton from '../components/ContactButton'
 
+// Image served from /public
+const PORTRAIT_IMG = '/sol de Mayo morado.png'
+
 const ABOUT_TEXT =
-  "With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let's build something incredible together!"
+  'Desarrolladores, profesionales de las ciencias económicas y vibe coders nos unimos para crear las herramientas que necesitas para automatizar tu vida hoy, en tiempos de IA.'
 
 const AboutSection: React.FC = () => {
   return (
@@ -12,17 +15,17 @@ const AboutSection: React.FC = () => {
       className="relative min-h-screen flex flex-col items-center justify-center px-5 sm:px-8 md:px-10 py-20 overflow-hidden"
       style={{ background: '#0C0C0C' }}
       id="about"
-      aria-label="About Jack"
+      aria-label="Acerca de Argentum.devs"
     >
-      {/* Decorative 3D images — absolutely positioned in corners */}
+      {/* Decorative images — absolutely positioned in corners */}
 
-      {/* Top-left: Moon */}
+      {/* Top-left: Drive image */}
       <FadeIn delay={0.1} x={-80} y={0} duration={0.9} className="absolute top-[4%] left-[1%] sm:left-[2%] md:left-[4%] pointer-events-none select-none z-0">
         <img
-          src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png"
+          src={PORTRAIT_IMG}
           alt=""
           aria-hidden
-          className="w-[120px] sm:w-[160px] md:w-[210px] h-auto"
+          className="w-[120px] sm:w-[160px] md:w-[210px] h-auto rounded-2xl"
           loading="lazy"
         />
       </FadeIn>
@@ -68,7 +71,7 @@ const AboutSection: React.FC = () => {
             className="hero-heading font-black uppercase leading-none tracking-tight text-center"
             style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
           >
-            About me
+            Acerca de
           </h2>
         </FadeIn>
 
@@ -84,7 +87,7 @@ const AboutSection: React.FC = () => {
           />
 
           <FadeIn delay={0.3} y={20}>
-            <ContactButton />
+            <ContactButton label="Contactanos" />
           </FadeIn>
         </div>
       </div>

@@ -176,7 +176,7 @@ const ProjectsSection: React.FC = () => {
           className="hero-heading font-black uppercase leading-none tracking-tight text-center"
           style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
         >
-          Project
+          Proyectos
         </h2>
       </FadeIn>
 

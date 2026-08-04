@@ -1,6 +1,9 @@
 import React from 'react'
 
-const ContactButton: React.FC<{ className?: string }> = ({ className = '' }) => {
+const ContactButton: React.FC<{ className?: string; label?: string }> = ({
+  className = '',
+  label = 'Contact Me',
+}) => {
   return (
     <button
       id="contact-button"
@@ -21,7 +24,7 @@ const ContactButton: React.FC<{ className?: string }> = ({ className = '' }) => 
         window.location.href = `mailto:jack@3dcreator.com?subject=${subject}&body=${body}`
       }}
     >
-      Contact Me
+      {label}
     </button>
   )
 }

@@ -10,27 +10,27 @@ interface Service {
 const SERVICES: Service[] = [
   {
     number: '01',
-    name: '3D Modeling',
+    name: 'Web-apps para tu negocio',
     description:
-      'Creation of detailed objects, characters, or environments tailored to specific client needs, ideal for games, products, and visualizations.',
+      'Desarrollamos aplicaciones y sistemas para tu negocio integrados a todos los medios de pago y ARCA. Nuestro objetivo es que digitalices tu comercio y tengas la contabilidad a un costo mínimo automatizando todos tus procesos.',
   },
   {
     number: '02',
-    name: 'Rendering',
+    name: 'Automatizaciones',
     description:
-      'High-quality, photorealistic renders that showcase designs with custom lighting, textures, and materials to bring concepts to life.',
+      'Creamos bots personalizados de WhatsApp para tu negocio y automatizamos el contenido de tus redes sociales 100% con IA para que te desligues totalmente de ese trabajo y seas más eficiente.',
   },
   {
     number: '03',
-    name: 'Motion Design',
+    name: 'Acompañante IA',
     description:
-      'Dynamic animations and motion graphics that add energy and storytelling to brands, products, and digital experiences.',
+      'Te ayudamos a aplicar IA a tu negocio, automatizando procesos con las herramientas que ya utilizas. Te enseñamos a usar las herramientas para que vos mismo la apliques.',
   },
   {
     number: '04',
-    name: 'Branding',
+    name: 'Argentum comunidad',
     description:
-      'Crafting cohesive visual identities — from logos to full brand systems — that communicate a clear and memorable presence.',
+      'Desarrollamos video-juegos, salas de streaming privadas, fomentando la educación y un uso consciente y recreativo de las plataformas digitales.',
   },
   {
     number: '05',
@@ -54,7 +54,7 @@ const ServicesSection: React.FC = () => {
           className="font-black uppercase text-center mb-16 sm:mb-20 md:mb-28 leading-none tracking-tight"
           style={{ color: '#0C0C0C', fontSize: 'clamp(3rem, 12vw, 160px)' }}
         >
-          Services
+          Nuestros servicios
         </h2>
       </FadeIn>
 
